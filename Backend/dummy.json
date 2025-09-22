@@ -1,0 +1,15 @@
+{
+  "appName": "My Cool App",
+  "version": "1.0.0",
+  "author": "TestUser",
+  "features": [
+    "authentication",
+    "chat",
+    "notifications"
+  ],
+  "database": {
+    "host": "localhost",
+    "port": 27017,
+    "name": "myappdb"
+  }
+}
